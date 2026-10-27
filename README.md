@@ -16,6 +16,11 @@
 </p>
 
 <p align="center">
+  <a href="https://youtu.be/BihWwOcwBkM"><img src="assets/lvs-video.jpg" width="720" alt="Watch: LVS in 5 minutes"></a><br>
+  <sub>▶ <a href="https://youtu.be/BihWwOcwBkM">Watch LVS in 5 minutes</a> — subtitles in English and Russian, auto-translated into other languages</sub>
+</p>
+
+<p align="center">
   <a href="https://lvs.network">lvs.network</a> ·
   <a href="https://t.me/LVSNetworkBot">@LVSNetworkBot</a> ·
   <a href="mailto:support@lvs.network">support@lvs.network</a>
