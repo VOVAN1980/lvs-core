@@ -34,7 +34,7 @@ A photo of a shop sign, a check on site, a short live video from a place — som
 
 - **Tasks near you.** Find tasks by country, region or town, or post your own with a deadline and a price.
 - **Proof, not promises.** Photos and videos are taken by the LVS camera with time and GPS attached; live video from the spot, a GPS check-in, a file or a text are also possible. Faces and number plates can be hidden on request.
-- **Fair outcomes.** Accepted work is paid at once. If the requester stays silent, the worker is paid automatically. A dispute is decided by a built-in judge from the evidence — place, time, media — not from words; paid tasks allow a short appeal to a human administrator.
+- **Fair outcomes.** Accepted work is paid at once. If the requester stays silent, the worker is paid automatically. A dispute is decided by a built-in judge from the evidence — place, time, capture authenticity — not from words; paid tasks allow a short appeal to a human administrator.
 - **Honest rating.** It changes only on real outcomes: a payout or a judge's decision.
 - **VU** — the in-app unit for paid tasks: 1 VU = 1 USDT/USDC. Deposits and withdrawals go to your own crypto wallet on BNB Chain, Ethereum, Polygon, Base and TON.
 - **BON** — bonus points to try LVS without money: 10 BON for confirming your identity in [@LVSNetworkBot](https://t.me/LVSNetworkBot), +1 for every invited friend. BON are never money.
@@ -60,7 +60,7 @@ All versions and checksums: [Releases](https://github.com/VOVAN1980/lvs-core/rel
 
 ## How it is built (in short)
 
-LVS is a peer-to-peer network with one shared core (Rust) that runs on every device. Each action is a signed event, and every device checks the same rules, so no single server decides alone. Money movements are recorded in an append-only ledger with independent verification; keys that can move funds live only in a separate signing service, never in the application server.
+LVS is a peer-to-peer network with one shared core (Rust) that runs on every device. Each action is a signed event, and every device checks the same rules, so no single server decides alone. Money movements are recorded in an append-only ledger with independent verification; keys that can move funds live only in a separate signing service, never in the application server. Before launch that service moves to its own server.
 
 ## Status
 
