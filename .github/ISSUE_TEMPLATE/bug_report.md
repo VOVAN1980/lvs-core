@@ -18,7 +18,7 @@ A short description of the problem.
 **Device and version**
 - Platform: Android / Windows / Telegram mini app
 - Device or OS version:
-- LVS version (release name, e.g. v1.0.0-beta.1):
+- LVS version (release name, e.g. v1.0.0):
 
 **Screenshots**
 If possible. Please hide personal data before posting.

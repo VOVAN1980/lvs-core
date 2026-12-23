@@ -60,11 +60,11 @@ All versions and checksums: [Releases](https://github.com/VOVAN1980/lvs-core/rel
 
 ## How it is built (in short)
 
-LVS is a peer-to-peer network with one shared core (Rust) that runs on every device. Each action is a signed event, and every device checks the same rules, so no single server decides alone. Money movements are recorded in an append-only ledger with independent verification; keys that can move funds live only in a separate signing service, never in the application server. Before launch that service moves to its own server.
+LVS is a peer-to-peer network with one shared core (Rust) that runs on every device. Each action is a signed event, and every device checks the same rules, so no single server decides alone. Money movements are recorded in an append-only ledger with independent verification; keys that can move funds live only in a separate signing service, never in the application server. That service runs on its own server.
 
 ## Status
 
-LVS is in **test mode** on Android, Windows and Telegram. The official launch will start with a clean ledger: test balances are not carried over. The source code is not public.
+LVS works on Android, Windows and in Telegram. The source code is not public.
 
 ## Contact
 
